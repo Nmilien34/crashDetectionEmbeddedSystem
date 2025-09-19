@@ -1,0 +1,12 @@
+{
+    "telegram_token": "YOUR_BOT_TOKEN",
+    "chat_id": "YOUR_CHAT_ID",
+    "thresholds": {
+        "light_crash": 2.5,
+        "moderate_crash": 4.0,
+        "severe_crash": 6.0
+    },
+    "gps_port": 2947,
+    "sensor_update_rate": 0.1,
+    "crash_cooldown": 10
+}

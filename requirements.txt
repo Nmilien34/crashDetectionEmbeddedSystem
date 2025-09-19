@@ -1,0 +1,5 @@
+numpy>=1.21.0
+python-telegram-bot>=20.0
+gpsd-py3>=0.3.0
+adafruit-circuitpython-mpu6050>=2.0.0
+adafruit-blinka>=8.0.0
